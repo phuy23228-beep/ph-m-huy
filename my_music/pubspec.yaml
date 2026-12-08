@@ -1,0 +1,21 @@
+name: my_music
+description: My Music - ứng dụng nghe nhạc cá nhân
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter: {sdk: flutter}
+  just_audio: ^0.9.40
+  just_audio_background: ^0.0.1-beta.13
+  sqflite: ^2.3.3
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  file_picker: ^8.1.2
+  audio_metadata_reader: ^1.4.1
+  provider: ^6.1.2
+  crypto: ^3.0.5
+  archive: ">=3.6.1 <4.0.0"
+  share_plus: ^10.0.2
+flutter:
+  uses-material-design: true
